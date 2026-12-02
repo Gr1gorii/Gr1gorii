@@ -22,7 +22,11 @@ I collected **247,604 prices** of **2,205 products** in 6 Italian online shops, 
 
 The median label announced **-25%**; the median real discount was **-2.0%**. **48%** of those 882 labels gave no real discount, and only **14.6%** of 1,903 products in stock were cheaper on Black Friday than at their lowest point in the month before.
 
-[Full report](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md) · [Project site](https://gr1gorii.github.io/price-tracker/) · [Tableau dashboard](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026)
+Built end to end: a polite collector on three machines (GitHub Actions, a server and a Mac), dbt models on DuckDB with a test that the SQL equals the Python checker on every label, a survival analysis of how labels come back, and a classifier served with FastAPI in Docker and as an [in-browser demo](https://huggingface.co/spaces/GKL1/discount-label-scorer).
+
+<a href="https://gr1gorii.github.io/price-tracker/"><img src="https://gr1gorii.github.io/price-tracker/og.png" alt="Project site: one Black Friday label checked against the product's price history" width="760"></a>
+
+[Full report](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md), [project site](https://gr1gorii.github.io/price-tracker/), [Tableau dashboard](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026), [live demo](https://huggingface.co/spaces/GKL1/discount-label-scorer)
 
 ### [Retail Demand Planner](https://github.com/Gr1gorii/retail-demand-planner)
 

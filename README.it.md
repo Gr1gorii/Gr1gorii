@@ -22,7 +22,11 @@ Dal 2 ottobre al 1° dicembre 2026 ho raccolto **247.604 rilevazioni di prezzo**
 
 Lo sconto mediano dichiarato era del **25%**, quello effettivo del **2,0%**. Il **48%** delle 882 offerte non comportava alcun risparmio rispetto al minimo precedente. Il giorno del Black Friday solo il **14,6%** dei 1.903 prodotti disponibili costava meno del minimo del mese precedente.
 
-[Rapporto completo](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md) · [Sito del progetto](https://gr1gorii.github.io/price-tracker/) · [Dashboard Tableau](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026)
+Ho costruito tutto il processo: un collector rispettoso dei siti su tre macchine (GitHub Actions, un server e un Mac), modelli dbt su DuckDB con un test che verifica che il SQL dia gli stessi risultati del controllo in Python su ogni offerta, un'analisi di sopravvivenza su come le offerte ritornano e un classificatore servito con FastAPI in Docker e come [demo nel browser](https://huggingface.co/spaces/GKL1/discount-label-scorer).
+
+<a href="https://gr1gorii.github.io/price-tracker/"><img src="https://gr1gorii.github.io/price-tracker/og.png" alt="Sito del progetto: un'offerta del Black Friday confrontata con lo storico dei prezzi del prodotto" width="760"></a>
+
+[Rapporto completo](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md), [sito del progetto](https://gr1gorii.github.io/price-tracker/), [dashboard Tableau](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026), [demo](https://huggingface.co/spaces/GKL1/discount-label-scorer)
 
 ### [Previsione della domanda e gestione delle scorte](https://github.com/Gr1gorii/retail-demand-planner)
 
