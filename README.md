@@ -10,7 +10,7 @@ Based in Venice, Italy. I have the right to work in Italy (no visa sponsorship n
 
 Data Scientist or Data Analyst roles in Milan, Venice, Padua or Treviso, or remote.
 
-[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Portfolio](https://gr1gorii.github.io/Gr1gorii/)
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/), [Black Friday project site](https://gr1gorii.github.io/price-tracker/)
 
 ## Featured projects
 
@@ -34,7 +34,7 @@ LightGBM daily forecasts and a weekly replenishment policy for **1,437** food it
 
 ### [Email Campaign Uplift](https://github.com/Gr1gorii/discount-uplift)
 
-Hillstrom randomized email experiment, **42,613** customers: email lifts conversion by **0.68 pp** (95% CI 0.50–0.86). Targeting the top 30% was not significantly more profitable than mailing everyone (−\$66 per 10,000 customers, 95% CI −\$989 to \$804), so I would run a new randomized pilot before a rollout.
+Hillstrom randomized email experiment, **42,613** customers: email lifts conversion by **0.68 pp** (95% CI 0.50 to 0.86). Targeting the top 30% was not significantly more profitable than mailing everyone (-\$66 per 10,000 customers, 95% CI -\$989 to \$804), so I would run a new randomized pilot before a rollout.
 
 ### [Customer Lifetime Value and Segmentation](https://github.com/Gr1gorii/ecommerce-clv-segmentation)
 
@@ -42,31 +42,32 @@ BG/NBD + Gamma-Gamma on Online Retail II, backtested on three time windows. The 
 
 ### [Hotel Booking Analytics](https://github.com/Gr1gorii/hotel-booking-analytics)
 
-**119,390** bookings: cancellation was **41.7%** at the city hotel vs **27.8%** at the resort, and **57.0%** for bookings made more than 180 days ahead vs **9.6%** at 0–7 days. A late-cancellation model is documented but kept offline: the small gain comes with many false alarms.
+**119,390** bookings: cancellation was **41.7%** at the city hotel vs **27.8%** at the resort, and **57.0%** for bookings made more than 180 days ahead vs **9.6%** at 0 to 7 days. A late-cancellation model is documented but kept offline: the small gain comes with many false alarms.
 
 ### Also
 
-- [Fraud Alert Queue](https://github.com/Gr1gorii/fraud-alert-queue) — LightGBM review queue on IEEE-CIS card payments. A random split overstates PR-AUC by **65%** (0.77 vs 0.47) compared with a test on the last 45 days. [Live app](https://gr1gorii-fraud-alert-queue.streamlit.app/).
-- [Copilot Agent Economics](https://github.com/Gr1gorii/copilot-agent-economics) — 301,026 public GitHub Copilot agent sessions; I estimated 7.7% savings from pruning old tool outputs after cache expiry and designed an A/B test to validate the change.
-- [Motor Insurance Pricing](https://github.com/Gr1gorii/fremtpl2-motor-insurance-pricing) — GLMs vs gradient boosting on 678,013 policies; I recommended the GLM (deviance only 0.82% worse, and readable rating factors).
-- [Document Search RAG](https://github.com/Gr1gorii/document-search-rag) — local RAG over 12 FastAPI documentation pages, with citations and abstention. Expected page among the top four results for 45/45 answerable questions; abstained on 15/15 out-of-scope questions.
+- [Fraud Alert Queue](https://github.com/Gr1gorii/fraud-alert-queue): LightGBM review queue on IEEE-CIS card payments. A random split overstates PR-AUC by **65%** (0.77 vs 0.47) compared with a test on the last 45 days. [Live app](https://gr1gorii-fraud-alert-queue.streamlit.app/).
+- [Copilot Agent Economics](https://github.com/Gr1gorii/copilot-agent-economics): 301,026 public GitHub Copilot agent sessions; I estimated 7.7% savings from pruning old tool outputs after cache expiry and designed an A/B test to validate the change.
+- [Motor Insurance Pricing](https://github.com/Gr1gorii/fremtpl2-motor-insurance-pricing): GLMs vs gradient boosting on 678,013 policies; I recommended the GLM (deviance only 0.82% worse, and readable rating factors).
+- [Document Search RAG](https://github.com/Gr1gorii/document-search-rag): local RAG over 12 FastAPI documentation pages, with citations and abstention. Expected page among the top four results for 45/45 answerable questions; abstained on 15/15 out-of-scope questions.
 
 [All repositories](https://github.com/Gr1gorii?tab=repositories)
 
 ## Skills
 
-**Languages and data:** Python (pandas, scikit-learn, LightGBM), SQL (PostgreSQL, SQLite; DuckDB in price-tracker and other portfolio work)
+**Main tools:** Python (pandas, scikit-learn, LightGBM), SQL (PostgreSQL, SQLite), Git
 
-**Statistics and ML:** time-based validation, A/B tests and uplift, bootstrap intervals, demand forecasting, CLV models. PyTorch and TensorFlow in an MSc thesis and hackathons.
+**Statistics and ML:** time-based validation, A/B tests and uplift, bootstrap intervals, survival analysis, demand forecasting, CLV models. PyTorch and TensorFlow in an MSc thesis and hackathons.
 
-**Pipelines and apps:** Git, GitHub Actions, Streamlit, FastAPI. Docker in project work. Airflow and Power BI in portfolio and hackathon projects. dbt and Tableau used in price-tracker.
+**Used in projects:** dbt, DuckDB, FastAPI, Docker, Tableau, Streamlit, GitHub Actions, Airflow, Power BI
 
 ## Education
 
-- **MSc in Computer Science**, Petro Mohyla Black Sea National University, October 2022 – February 2024
-- **BSc in Computer Science**, Petro Mohyla Black Sea National University, September 2018 – July 2022
-- **Erasmus+ exchange** (not a degree), Università Ca' Foscari Venezia, September 2019 – February 2020, Economics: Statistics, Econometrics, Game Theory, and Economics
+- **MSc in Computer Science**, Petro Mohyla Black Sea National University, October 2022 to February 2024
+- **BSc in Computer Science**, Petro Mohyla Black Sea National University, September 2018 to July 2022
+- **Erasmus+ exchange semester**, Università Ca' Foscari Venezia, September 2019 to February 2020: Statistics, Econometrics, Game Theory and Economics
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [hry.klymenko@gmail.com](mailto:hry.klymenko@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/)  
+Email: [hry.klymenko@gmail.com](mailto:hry.klymenko@gmail.com)

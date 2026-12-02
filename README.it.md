@@ -10,7 +10,7 @@ Vivo a Venezia, ho il diritto di lavorare in Italia senza sponsorizzazione per i
 
 Cerco un ruolo di Data Scientist o Data Analyst a Milano, Venezia, Padova o Treviso, oppure da remoto.
 
-[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Portfolio](https://gr1gorii.github.io/Gr1gorii/index.it.html)
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/), [sito del progetto Black Friday](https://gr1gorii.github.io/price-tracker/)
 
 ## Progetti in evidenza
 
@@ -34,7 +34,7 @@ Ho usato LightGBM per prevedere la domanda giornaliera di **1.437** prodotti ali
 
 ### [Effetto di una campagna email](https://github.com/Gr1gorii/discount-uplift)
 
-Nell’esperimento randomizzato Hillstrom su **42.613** clienti, l’email ha aumentato la conversione di **0,68 punti percentuali** (IC 95% da 0,50 a 0,86). Contattare solo il 30% con il maggior effetto stimato non ha prodotto un vantaggio significativo rispetto all’invio a tutti: la differenza di profitto stimata è stata di −66 dollari ogni 10.000 clienti (IC 95% da −989 a +804). Prima di estendere la strategia proporrei un nuovo test randomizzato.
+Nell’esperimento randomizzato Hillstrom su **42.613** clienti, l’email ha aumentato la conversione di **0,68 punti percentuali** (IC 95% da 0,50 a 0,86). Contattare solo il 30% con il maggior effetto stimato non ha prodotto un vantaggio significativo rispetto all’invio a tutti: la differenza di profitto stimata è stata di -66 dollari ogni 10.000 clienti (IC 95% da -989 a +804). Prima di estendere la strategia proporrei un nuovo test randomizzato.
 
 ### [Valore e segmentazione dei clienti](https://github.com/Gr1gorii/ecommerce-clv-segmentation)
 
@@ -42,31 +42,32 @@ Ho verificato i modelli BG/NBD e Gamma-Gamma sul dataset Online Retail II in tre
 
 ### [Analisi delle prenotazioni alberghiere](https://github.com/Gr1gorii/hotel-booking-analytics)
 
-Su **119.390** prenotazioni, il tasso di cancellazione è stato del **41,7%** nell’hotel di città e del **27,8%** nel resort. È salito al **57,0%** per le prenotazioni con oltre 180 giorni di anticipo, contro il **9,6%** per quelle effettuate con 0–7 giorni di anticipo. Ho documentato il modello per le cancellazioni tardive e l’ho tenuto offline perché il piccolo miglioramento comportava troppi falsi allarmi.
+Su **119.390** prenotazioni, il tasso di cancellazione è stato del **41,7%** nell’hotel di città e del **27,8%** nel resort. È salito al **57,0%** per le prenotazioni con oltre 180 giorni di anticipo, contro il **9,6%** per quelle effettuate da 0 a 7 giorni prima. Ho documentato il modello per le cancellazioni tardive e l’ho tenuto offline perché il piccolo miglioramento comportava troppi falsi allarmi.
 
 ### Altri progetti
 
-- [Fraud Alert Queue](https://github.com/Gr1gorii/fraud-alert-queue) — Coda di revisione dei pagamenti IEEE-CIS con LightGBM. La suddivisione casuale sovrastima la PR-AUC del **65%** rispetto al test sugli ultimi 45 giorni (0,77 contro 0,47). [Demo](https://gr1gorii-fraud-alert-queue.streamlit.app/).
-- [Copilot Agent Economics](https://github.com/Gr1gorii/copilot-agent-economics) — Su 301.026 sessioni pubbliche di GitHub Copilot ho stimato un risparmio del 7,7% eliminando i vecchi risultati degli strumenti dopo la scadenza della cache. Ho progettato un test A/B per verificare la modifica.
-- [Motor Insurance Pricing](https://github.com/Gr1gorii/fremtpl2-motor-insurance-pricing) — Confronto tra GLM e gradient boosting su 678.013 polizze. Ho raccomandato il GLM per la leggibilità dei fattori tariffari, con una devianza peggiore di appena lo 0,82%.
-- [Document Search RAG](https://github.com/Gr1gorii/document-search-rag) — Sistema RAG locale su 12 pagine della documentazione FastAPI, con citazioni e possibilità di astenersi. Nei test ha recuperato la pagina attesa tra i primi quattro risultati in 45 casi su 45 e si è astenuto in tutti i 15 casi fuori ambito.
+- [Fraud Alert Queue](https://github.com/Gr1gorii/fraud-alert-queue): coda di revisione dei pagamenti IEEE-CIS con LightGBM. La suddivisione casuale sovrastima la PR-AUC del **65%** rispetto al test sugli ultimi 45 giorni (0,77 contro 0,47). [Demo](https://gr1gorii-fraud-alert-queue.streamlit.app/).
+- [Copilot Agent Economics](https://github.com/Gr1gorii/copilot-agent-economics): su 301.026 sessioni pubbliche di GitHub Copilot ho stimato un risparmio del 7,7% eliminando i vecchi risultati degli strumenti dopo la scadenza della cache. Ho progettato un test A/B per verificare la modifica.
+- [Motor Insurance Pricing](https://github.com/Gr1gorii/fremtpl2-motor-insurance-pricing): confronto tra GLM e gradient boosting su 678.013 polizze. Ho raccomandato il GLM per la leggibilità dei fattori tariffari, con una devianza peggiore di appena lo 0,82%.
+- [Document Search RAG](https://github.com/Gr1gorii/document-search-rag): sistema RAG locale su 12 pagine della documentazione FastAPI, con citazioni e possibilità di astenersi. Nei test ha recuperato la pagina attesa tra i primi quattro risultati in 45 casi su 45 e si è astenuto in tutti i 15 casi fuori ambito.
 
 [Tutti i repository](https://github.com/Gr1gorii?tab=repositories)
 
 ## Competenze
 
-**Linguaggi e dati:** Python (pandas, scikit-learn, LightGBM), SQL (PostgreSQL e SQLite, oltre a DuckDB in price-tracker e in altri progetti).
+**Strumenti principali:** Python (pandas, scikit-learn, LightGBM), SQL (PostgreSQL, SQLite), Git.
 
-**Statistica e machine learning:** validazione temporale, test A/B e modelli di uplift, intervalli bootstrap, previsione della domanda e modelli CLV. Ho usato PyTorch e TensorFlow nella tesi magistrale e negli hackathon.
+**Statistica e machine learning:** validazione temporale, test A/B e modelli di uplift, intervalli bootstrap, analisi di sopravvivenza, previsione della domanda e modelli CLV. Ho usato PyTorch e TensorFlow nella tesi magistrale e negli hackathon.
 
-**Pipeline e applicazioni:** Git, GitHub Actions, Streamlit e FastAPI. Ho usato Docker nei progetti, Airflow e Power BI nei progetti di portfolio e negli hackathon, dbt e Tableau in price-tracker.
+**Usati nei progetti:** dbt, DuckDB, FastAPI, Docker, Tableau, Streamlit, GitHub Actions, Airflow, Power BI.
 
 ## Formazione
 
-- **MSc in Computer Science**, Petro Mohyla Black Sea National University, ottobre 2022 – febbraio 2024
-- **BSc in Computer Science**, Petro Mohyla Black Sea National University, settembre 2018 – luglio 2022
-- **Scambio Erasmus+**, Università Ca’ Foscari Venezia, settembre 2019 – febbraio 2020. Insegnamenti di statistica, econometria, teoria dei giochi ed economia.
+- **MSc in Computer Science**, Petro Mohyla Black Sea National University, da ottobre 2022 a febbraio 2024
+- **BSc in Computer Science**, Petro Mohyla Black Sea National University, da settembre 2018 a luglio 2022
+- **Semestre di scambio Erasmus+**, Università Ca’ Foscari Venezia, da settembre 2019 a febbraio 2020. Insegnamenti di statistica, econometria, teoria dei giochi ed economia.
 
 ## Contatti
 
-[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [hry.klymenko@gmail.com](mailto:hry.klymenko@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/)  
+Email: [hry.klymenko@gmail.com](mailto:hry.klymenko@gmail.com)
