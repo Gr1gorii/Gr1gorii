@@ -1,128 +1,68 @@
 [English](README.md) | [Italiano](README.it.md)
 
-Project website: [Gr1gorii](https://gr1gorii.github.io/Gr1gorii/)
-
 # Hryhorii Klymenko
 
-**Data Analyst / Junior Data Scientist · Retail, e-commerce & hospitality analytics**
+Data scientist and data analyst. I work with Python and SQL on retail, e-commerce and pricing questions, and I check results with time-based validation and confidence intervals before I trust them.
 
-MSc in Computer Science. I build analyses that end in a business decision: what to stock, whom to contact, what a customer is worth and whether a discount is real. Python and SQL, with time-based validation and confidence intervals rather than single-number claims.
+Based in Venice, Italy. I have the right to work in Italy (no visa sponsorship needed) and I am open to relocating.
 
-Open to junior data roles in Italy and remote (EU). Fully authorised to work in Italy; no visa or relocation assistance required.
+## What I'm looking for
 
-[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Devpost](https://devpost.com/GKL1) · [X](https://x.com/HKL1ne)
+Data Scientist or Data Analyst roles in Milan, Venice, Padua or Treviso, or remote.
 
-## Featured project
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Portfolio](https://gr1gorii.github.io/Gr1gorii/)
+
+## Featured projects
+
+Portfolio projects on public data, unless noted. Each repository has sources, method and limits.
 
 ### [Are Black Friday discounts real? Italy 2026](https://github.com/Gr1gorii/price-tracker)
 
-**Do Black Friday discount labels follow the rule that a discount must be counted from the lowest price of the previous 30 days?**
+I collected **247,604 prices** of **2,205 products** in 6 Italian online shops, twice a day from 2 October to 1 December 2026, and checked 882 Black Week labels that had at least 25 days of price history against each product’s lowest observed price in the preceding 30 days.
 
-- **247,604 prices** of 2,205 products in 6 Italian online shops, collected twice a day from 2 October to 1 December 2026 by a robots.txt-aware, rate-limited collector on three machines
-- **Result:** the typical label announced **-25%** and gave **-2%** against the 30-day low; 48% of 882 labels gave no real saving, and only 14.6% of products were cheaper on Black Friday than in the month before
-- A label that follows another one within 30 days is empty in 85% of cases (7% otherwise): promotion cycles shorter than the legal window
-- dbt models on DuckDB, with the Python checker rewritten in SQL and tested equal on all 882 labels; survival analysis; a classifier (ROC AUC 0.89) served with FastAPI in Docker and in the browser
+The median label announced **-25%**; the median real discount was **-2.0%**. **48%** of those 882 labels gave no real discount, and only **14.6%** of 1,903 products in stock were cheaper on Black Friday than at their lowest point in the month before.
 
-[Project website](https://gr1gorii.github.io/price-tracker/), [Tableau dashboard](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026), [live demo](https://huggingface.co/spaces/GKL1/discount-label-scorer), [full report](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md)
+[Full report](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md) · [Project site](https://gr1gorii.github.io/price-tracker/) · [Tableau dashboard](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026)
 
-Python, SQL, dbt, DuckDB, pandas, statsmodels, scikit-learn, FastAPI, Tableau, GitHub Actions
+### [Retail Demand Planner](https://github.com/Gr1gorii/retail-demand-planner)
 
-## Selected projects
+LightGBM daily forecasts and a weekly replenishment policy for **1,437** food items (Walmart M5). Simulated inventory cost was **20.75%** below seasonal naive, and lowest in all four windows and all nine cost scenarios.
 
-### 1. [Retail Demand Planner](https://github.com/Gr1gorii/retail-demand-planner)
+### [Email Campaign Uplift](https://github.com/Gr1gorii/discount-uplift)
 
-**Which forecast gives a grocery store the cheapest weekly replenishment?**
+Hillstrom randomized email experiment, **42,613** customers: email lifts conversion by **0.68 pp** (95% CI 0.50–0.86). Targeting the top 30% was not significantly more profitable than mailing everyone (−\$66 per 10,000 customers, 95% CI −\$989 to \$804), so I would run a new randomized pilot before a rollout.
 
-- Daily forecasts for **1,437 food items** (Walmart M5) across four chronological windows: LightGBM vs seasonal naive and a 28-day moving average
-- Forecasts turned into a weekly order policy with a two-day lead time and safety stock calibrated on validation data only
-- **Result:** LightGBM has the lowest simulated inventory cost, **20.8% below seasonal naive**, and is the cheapest in all four windows and all nine cost scenarios
+### [Customer Lifetime Value and Segmentation](https://github.com/Gr1gorii/ecommerce-clv-segmentation)
 
-Python · LightGBM · pandas · Streamlit (EN/IT)
+BG/NBD + Gamma-Gamma on Online Retail II, backtested on three time windows. The model beats both baselines on top-10% and top-20% revenue capture in all three windows; I use it to rank customers, not to forecast exact revenue, and I would start with a controlled reactivation test for 104 high-value dormant customers.
 
-<a href="https://github.com/Gr1gorii/retail-demand-planner">
-  <img src="https://raw.githubusercontent.com/Gr1gorii/retail-demand-planner/main/assets/en/overview.png" alt="Simulated inventory cost by forecasting method and savings by window" width="760">
-</a>
+### [Hotel Booking Analytics](https://github.com/Gr1gorii/hotel-booking-analytics)
 
-### 2. [Email Campaign Uplift](https://github.com/Gr1gorii/discount-uplift)
+**119,390** bookings: cancellation was **41.7%** at the city hotel vs **27.8%** at the resort, and **57.0%** for bookings made more than 180 days ahead vs **9.6%** at 0–7 days. A late-cancellation model is documented but kept offline: the small gain comes with many false alarms.
 
-**Is it more profitable to email only the customers the campaign actually persuades?**
+### Also
 
-- Randomized Hillstrom email experiment, **42,613 customers**: email lifts conversion by **0.68 pp** (95% CI 0.50–0.86)
-- Uplift model, incremental profit by targeting policy, bootstrap intervals and sensitivity to contact cost and coupon size
-- **Result:** targeting the top 30% is not significantly more profitable than mailing everyone (−$66 per 10,000 customers, 95% CI −$989 to $804), so I recommend a new randomized pilot before rollout
+- [Fraud Alert Queue](https://github.com/Gr1gorii/fraud-alert-queue) — LightGBM review queue on IEEE-CIS card payments. A random split overstates PR-AUC by **65%** (0.77 vs 0.47) compared with a test on the last 45 days. [Live app](https://gr1gorii-fraud-alert-queue.streamlit.app/).
+- [Copilot Agent Economics](https://github.com/Gr1gorii/copilot-agent-economics) — 301,026 public GitHub Copilot agent sessions; I estimated 7.7% savings from pruning old tool outputs after cache expiry and designed an A/B test to validate the change.
+- [Motor Insurance Pricing](https://github.com/Gr1gorii/fremtpl2-motor-insurance-pricing) — GLMs vs gradient boosting on 678,013 policies; I recommended the GLM (deviance only 0.82% worse, and readable rating factors).
+- [Document Search RAG](https://github.com/Gr1gorii/document-search-rag) — local RAG over 12 FastAPI documentation pages, with citations and abstention. Expected page among the top four results for 45/45 answerable questions; abstained on 15/15 out-of-scope questions.
 
-Python · scikit-learn · bootstrap · Streamlit (EN/IT)
-
-<details>
-<summary>Preview: profit by targeting policy</summary>
-
-![Incremental profit and bootstrap intervals by targeting policy](https://raw.githubusercontent.com/Gr1gorii/discount-uplift/main/reports/policy_profit.png)
-
-</details>
-
-### 3. [Customer Lifetime Value & Segmentation](https://github.com/Gr1gorii/ecommerce-clv-segmentation)
-
-**What is each customer worth over the next year, and what should we do with each segment?**
-
-- BG/NBD + Gamma-Gamma model on UK transactions from Online Retail II, backtested on three time windows against two baselines
-- The model beats both baselines on top-10% and top-20% revenue capture in all three windows; I use it to rank customers, not to forecast exact revenue
-- **Result:** CAC reference ranges and an action for each segment, including a costed reactivation test for 104 high-value dormant customers
-
-Python · lifetimes · pandas · Streamlit (EN/IT)
-
-<details>
-<summary>Preview: portfolio dashboard</summary>
-
-![Streamlit dashboard with segment contribution and customer value distribution](https://raw.githubusercontent.com/Gr1gorii/ecommerce-clv-segmentation/main/reports/figures/en/dashboard.jpg)
-
-</details>
-
-### 4. [Hotel Booking Analytics](https://github.com/Gr1gorii/hotel-booking-analytics)
-
-**Where do hotel cancellations come from, and can late ones be predicted?**
-
-- **119,390 bookings** analysed with SQL views, an interactive dashboard and a management brief
-- **Finding:** 41.7% of bookings canceled at the city hotel vs 27.8% at the resort; the cancellation rate is 57.0% for bookings made more than 180 days ahead vs 9.6% at 0–7 days
-- Late-cancellation model with time-based validation and a feature-leakage audit; kept offline because its small gain comes with many false alarms
-
-Python · SQL (SQLite) · scikit-learn · Streamlit
-
-<details>
-<summary>Preview: booking dashboard</summary>
-
-![Hotel dashboard with booking totals, cancellation rates and monthly trends](https://raw.githubusercontent.com/Gr1gorii/hotel-booking-analytics/main/docs/images/overview.jpg)
-
-</details>
-
-### 5. [Document Search RAG](https://github.com/Gr1gorii/document-search-rag)
-
-**Can a small local model answer documentation questions with sources you can check?**
-
-- Local RAG (BM25 + Ollama) over 12 FastAPI documentation pages, with citations and abstention when evidence is missing
-- Expected page among the top four results for 45/45 answerable questions; abstained on 15/15 out-of-scope questions; failure cases documented
-
-Python · FastAPI · BM25 · Ollama
+[All repositories](https://github.com/Gr1gorii?tab=repositories)
 
 ## Skills
 
-**Analytics:** Python, pandas, SQL (DuckDB, SQLite), Streamlit dashboards, Tableau  
-**Statistics & ML:** A/B tests and uplift, bootstrap intervals, survival analysis, demand forecasting (LightGBM), CLV models, scikit-learn, time-based validation  
-**Data engineering:** web data collection, dbt, Parquet, scheduled pipelines (GitHub Actions), pytest  
-**AI:** local RAG and evaluation of model answers
+**Languages and data:** Python (pandas, scikit-learn, LightGBM), SQL (PostgreSQL, SQLite; DuckDB in price-tracker and other portfolio work)
 
-## More projects
+**Statistics and ML:** time-based validation, A/B tests and uplift, bootstrap intervals, demand forecasting, CLV models. PyTorch and TensorFlow in an MSc thesis and hackathons.
 
-[Customer Repeat Purchase Analysis](https://github.com/Gr1gorii/customer-repeat-purchase-analysis) · [Processing Efficiency Study](https://github.com/Gr1gorii/processing-efficiency-study) · [TON Tracker](https://github.com/Gr1gorii/ton-tracker) · [HeatRelay](https://github.com/Gr1gorii/HeatRelay) · [All repositories](https://github.com/Gr1gorii?tab=repositories)
+**Pipelines and apps:** Git, GitHub Actions, Streamlit, FastAPI. Docker in project work. Airflow and Power BI in portfolio and hackathon projects. dbt and Tableau used in price-tracker.
 
-Portfolio projects on public data. Each repository documents its sources, checks and limitations.
+## Education
 
-## Project code license
+- **MSc in Computer Science**, Petro Mohyla Black Sea National University, October 2022 – February 2024
+- **BSc in Computer Science**, Petro Mohyla Black Sea National University, September 2018 – July 2022
+- **Erasmus+ exchange** (not a degree), Università Ca' Foscari Venezia, September 2019 – February 2020, Economics: Statistics, Econometrics, Game Theory, and Economics
 
-Copyright (c) 2026 Gr1gorii.
+## Contact
 
-The original project code authored by Gr1gorii is licensed under the
-GNU General Public License version 3 only (`GPL-3.0-only`).
-See [LICENSE](LICENSE) for the full terms.
-
-Third-party code, datasets, and materials retain their respective licenses
-and attribution requirements. This license does not replace those terms.
+[LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [hry.klymenko@gmail.com](mailto:hry.klymenko@gmail.com)
