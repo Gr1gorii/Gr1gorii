@@ -105,9 +105,9 @@ Python · FastAPI · BM25 · Ollama
 
 ## Competenze
 
-**Analisi:** Python, pandas, SQL (DuckDB, SQLite), dashboard Streamlit  
-**Statistica e ML:** test A/B e uplift, intervalli bootstrap, previsione della domanda (LightGBM), modelli CLV, scikit-learn, validazione temporale  
-**Data engineering:** raccolta di dati dal web, Parquet, pipeline pianificate (GitHub Actions), pytest  
+**Analisi:** Python, pandas, SQL (DuckDB, SQLite), dashboard Streamlit, Tableau  
+**Statistica e ML:** test A/B e uplift, intervalli bootstrap, analisi di sopravvivenza, previsione della domanda (LightGBM), modelli CLV, scikit-learn, validazione temporale  
+**Data engineering:** raccolta di dati dal web, dbt, Parquet, pipeline pianificate (GitHub Actions), pytest  
 **AI:** RAG locale e valutazione delle risposte del modello
 
 ## Altri progetti
