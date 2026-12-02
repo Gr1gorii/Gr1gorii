@@ -12,17 +12,20 @@ Open to junior data roles in Italy and remote (EU). Fully authorised to work in 
 
 [LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Devpost](https://devpost.com/GKL1) · [X](https://x.com/HKL1ne)
 
-## Currently building
+## Featured project
 
 ### [Are Black Friday discounts real? Italy 2026](https://github.com/Gr1gorii/price-tracker)
 
-Under the EU Omnibus directive, an announced discount must be calculated from the lowest price of the previous 30 days. I track **~1,800 products in 5 Italian online shops twice a day** to test whether Black Friday discounts (27 Nov 2026) follow that rule.
+**Do Black Friday discount labels follow the rule that a discount must be counted from the lowest price of the previous 30 days?**
 
-- Scheduled collector: robots.txt-aware, rate-limited, Parquet + DuckDB storage, twice-daily runs
-- Compliance checker: true 30-day low, claimed vs honest discount, flags for inflated reference prices and price increases just before a discount
-- **Results: early December 2026**
+- **247,604 prices** of 2,205 products in 6 Italian online shops, collected twice a day from 2 October to 1 December 2026 by a robots.txt-aware, rate-limited collector on three machines
+- **Result:** the typical label announced **-25%** and gave **-2%** against the 30-day low; 48% of 882 labels gave no real saving, and only 14.6% of products were cheaper on Black Friday than in the month before
+- A label that follows another one within 30 days is empty in 85% of cases (7% otherwise): promotion cycles shorter than the legal window
+- dbt models on DuckDB, with the Python checker rewritten in SQL and tested equal on all 882 labels; survival analysis; a classifier (ROC AUC 0.89) served with FastAPI in Docker and in the browser
 
-Python · httpx · DuckDB · pandas · GitHub Actions · pytest
+[Project website](https://gr1gorii.github.io/price-tracker/), [Tableau dashboard](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026), [live demo](https://huggingface.co/spaces/GKL1/discount-label-scorer), [full report](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md)
+
+Python, SQL, dbt, DuckDB, pandas, statsmodels, scikit-learn, FastAPI, Tableau, GitHub Actions
 
 ## Selected projects
 

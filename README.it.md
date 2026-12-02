@@ -12,17 +12,20 @@ Disponibile per ruoli junior nei dati in Italia e da remoto (UE). Autorizzato a 
 
 [LinkedIn](https://www.linkedin.com/in/hryhorii-klymenko/) · [Devpost](https://devpost.com/GKL1) · [X](https://x.com/HKL1ne)
 
-## In corso
+## Progetto principale
 
 ### [Gli sconti del Black Friday sono reali? Italia 2026](https://github.com/Gr1gorii/price-tracker)
 
-Con la direttiva Omnibus (art. 17-bis del Codice del Consumo), uno sconto annunciato deve essere calcolato sul prezzo più basso dei 30 giorni precedenti. Monitoro **circa 1.800 prodotti in 5 negozi online italiani due volte al giorno** per verificare se gli sconti del Black Friday (27 novembre 2026) rispettano questa regola.
+**Gli sconti del Black Friday rispettano la regola per cui uno sconto va calcolato sul prezzo più basso dei 30 giorni precedenti?**
 
-- Raccolta pianificata: rispetta robots.txt, limita la frequenza delle richieste, salva in Parquet + DuckDB, due esecuzioni al giorno
-- Verifica di conformità: vero minimo a 30 giorni, sconto dichiarato vs sconto reale, segnalazione di prezzi di riferimento gonfiati e di aumenti di prezzo subito prima dello sconto
-- **Risultati: inizio dicembre 2026**
+- **247.604 prezzi** di 2.205 prodotti in 6 negozi online italiani, raccolti due volte al giorno dal 2 ottobre al 1° dicembre 2026 su tre macchine, con un collector che rispetta robots.txt e limita la frequenza delle richieste
+- **Risultato:** l'etichetta tipica annunciava **-25%** e dava **-2%** rispetto al minimo dei 30 giorni; il 48% delle 882 etichette non dava alcun risparmio reale, e solo il 14,6% dei prodotti costava meno al Black Friday che nel mese precedente
+- Un'etichetta che arriva entro 30 giorni da un'altra è vuota nell'85% dei casi (7% negli altri): cicli promozionali più brevi della finestra prevista dalla legge
+- Modelli dbt su DuckDB, con il controllo Python riscritto in SQL e verificato identico su tutte le 882 etichette; analisi di sopravvivenza; un classificatore (ROC AUC 0,89) servito con FastAPI in Docker e nel browser
 
-Python · httpx · DuckDB · pandas · GitHub Actions · pytest
+[Sito del progetto](https://gr1gorii.github.io/price-tracker/), [dashboard Tableau](https://public.tableau.com/app/profile/hryhorii.klymenko/viz/BlackFridayPriceAuditItaly2026/BlackFridayPriceAuditItaly2026), [demo](https://huggingface.co/spaces/GKL1/discount-label-scorer), [report completo](https://github.com/Gr1gorii/price-tracker/blob/main/docs/report.md)
+
+Python, SQL, dbt, DuckDB, pandas, statsmodels, scikit-learn, FastAPI, Tableau, GitHub Actions
 
 ## Progetti selezionati
 
